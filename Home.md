@@ -22,7 +22,7 @@ The LEDs flash once the project is done initializing(~3 seconds).  When a User s
 Next, using the magnetic API endpoint the project attempts to determine which User the magnetic corresponds to.  If no User is found the LEDs turn red.  If a User is found, the User's RFID endpoint is called(privileged operation) and in case of a success the LEDs turn green.  In the case of a (network) error the LEDs turn yellow.  If this occurs an officer should be alerted and the device possibly restarted.
 
 
-To compile the code you must have the [ArduinoRC library](https://github.com/CMU-Robotics-Club/arduinorc) and [Adafruit NeoPixel Library](https://github.com/adafruit/Adafruit_NeoPixel) installed.
+To compile the code you must have the [ArduinoRC library](https://github.com/CMU-Robotics-Club/arduinorc), [Arduino PS/2 Keyboard library](http://playground.arduino.cc/Main/PS2Keyboard), and [Adafruit NeoPixel Library](https://github.com/adafruit/Adafruit_NeoPixel) installed.
 
 This project cannot use the Arduino PS/2 Keyboard library because this library uses 1 static interrupt buffer regardless of how many Keyboard instances on creates.  Since the magnetic and RFID information are sent at the same time, a custom PS/2 solution had to be made.
 
