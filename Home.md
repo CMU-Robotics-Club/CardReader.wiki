@@ -15,7 +15,7 @@
 
 # Software
 
-When a User swipes their card both the magnetic ID and RFID are read by their respective readers.  The RFID reader is situated beneath the magnetic reader as shown in the picture below:
+The LEDs flash once the project is done initializing(~3 seconds).  When a User swipes their card both the magnetic ID and RFID are read by their respective readers.  The RFID reader is situated beneath the magnetic reader as shown in the picture below:
 
 ![image](https://cloud.githubusercontent.com/assets/595943/6191955/8c7cb978-b37b-11e4-89ae-4741e5937e60.png)
 
